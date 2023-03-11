@@ -6,4 +6,6 @@ MAVLink (Micro Air Vehicle Link) is a very lightweight messaging protocol for co
 
 [QGroundControl](http://qgroundcontrol.org/) -- Ground Control Station for MAVLink autopilots, with tested support for Android, iOS, Mac OS, Linux, and Windows
 
+FPV – first person’s view
+
 VTOL - A vertical take-off and landing  aircraft
