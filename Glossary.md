@@ -13,3 +13,5 @@ OSD — On Screen Display
 
 FPV – first person’s view
 
+https://lenker0.gitbook.io/ros-robotics-projects/glava-1.-nachalo-raboty-s-razrabotkoi-prilozhenii-ros-robotics/nachalo-raboty-s-ros
+
