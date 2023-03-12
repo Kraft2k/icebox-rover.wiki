@@ -2,10 +2,14 @@ UAV - An unmanned aerial vehicle
 
 UGV - An unmanned ground vehicles with [ackermann and differential](https://docs.px4.io/main/en/frames_rover/#rover-types) steering.
 
+VTOL - A vertical take-off and landing  aircraft
+
+
 MAVLink (Micro Air Vehicle Link) is a very lightweight messaging protocol for communicating with drones (and between onboard drone components).
 
 [QGroundControl](http://qgroundcontrol.org/) -- Ground Control Station for MAVLink autopilots, with tested support for Android, iOS, Mac OS, Linux, and Windows
 
+OSD — On Screen Display
+
 FPV – first person’s view
 
-VTOL - A vertical take-off and landing  aircraft
