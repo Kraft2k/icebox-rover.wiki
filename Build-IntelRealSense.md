@@ -11,3 +11,5 @@ this step can be skipped!
 ### for NVidia Jetson Devices
 
 https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_jetson.md
+
+https://github.com/IntelRealSense/realsense-ros
