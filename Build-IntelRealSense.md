@@ -1,7 +1,7 @@
 https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
 
 if Error:
-Unsupported kernel version 5.10.104-tegra . The Focal patches are maintained for Ubuntu LTS with kernel 5.4, 5.8, 5.11 only
+"Unsupported kernel version 5.10.104-tegra . The Focal patches are maintained for Ubuntu LTS with kernel 5.4, 5.8, 5.11 only"
 
 for "Build and apply patched kernel modules for"
 
