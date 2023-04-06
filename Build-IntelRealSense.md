@@ -6,3 +6,8 @@ if Error:
 for "Build and apply patched kernel modules for"
 
 this step can be skipped! 
+
+
+for NVidia Jetson Devices
+
+https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_jetson.md
