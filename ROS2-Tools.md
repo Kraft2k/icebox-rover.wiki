@@ -35,5 +35,11 @@ List all: messages, services, actions
 
 ### ros2 interface package realsense2_camera_msgs
 
-only for realsense2_camera_msgs
+realsense2_camera_msgs/srv/DeviceInfo
+
+realsense2_camera_msgs/msg/Extrinsics
+
+realsense2_camera_msgs/msg/IMUInfo
+
+realsense2_camera_msgs/msg/Metadata
 
