@@ -1,5 +1,10 @@
 
+
+
 sudo apt install python3-pip
+
+Install ROS2 FOXY
+https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
 sudo apt install ros-foxy-tf-transformations
 
