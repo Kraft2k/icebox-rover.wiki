@@ -9,6 +9,10 @@ sudo snap install code --classic
 sudo apt install ros-humble-rmw-cyclonedds-cpp
 
 
+in waffle.yaml
+
 #robot_model_type: "differential"
 
 robot_model_type: "nav2_amcl::DifferentialMotionModel"
+
+sudo apt install ros-humble-urdf-tutorial
