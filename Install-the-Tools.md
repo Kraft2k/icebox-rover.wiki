@@ -20,5 +20,7 @@ sudo apt install ros-humble-urdf-tutorial
 
 sudo apt install ros-humble-nav2-simple-commander
 
+sudo apt install ros-humble-tf-transformations
+
 
 
