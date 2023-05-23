@@ -21,3 +21,7 @@ ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True
 Save map 
 
 ros2 run nav2_map_server map_saver_cli -f maps/turtlebot3_map
+
+View urdf file
+
+ros2 launch urdf_tutorial display.launch.py model:=my_robot.urdf
