@@ -16,3 +16,9 @@ in waffle.yaml
 robot_model_type: "nav2_amcl::DifferentialMotionModel"
 
 sudo apt install ros-humble-urdf-tutorial
+
+
+sudo apt install ros-humble-nav2-simple-commander
+
+
+
