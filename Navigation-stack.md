@@ -7,14 +7,14 @@ On desktop run RVIZ
 ros2 launch rplidar_ros view_rplidar.launch.py
 
 
-Run GAZEBO 
+### Run GAZEBO 
 
 ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 
 
 ros2 run turtlebot3_teleop teleop_keyboard
 
-Run RVIZ
+### Run RVIZ
 
 ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True
 
