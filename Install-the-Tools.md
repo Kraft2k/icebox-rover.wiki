@@ -22,5 +22,7 @@ sudo apt install ros-humble-nav2-simple-commander
 
 sudo apt install ros-humble-tf-transformations
 
+sudo apt install python3-transforms3d
+
 
 
