@@ -1,6 +1,4 @@
 
-sudo apt install python3-serial
-
 sudo apt install python3-pip
 
 Install ROS2 FOXY
@@ -20,3 +18,10 @@ pip3 install -e PyVESC/
 if PermissionError: [Errno 13] Permission denied: '/dev/serial/by-id/
 
 sudo chmod 666 /dev/ttyACM0
+
+sudo apt install python3-serial
+
+
+insert raw in zuuu_hal.py
+
+import serial
