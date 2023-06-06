@@ -15,9 +15,6 @@ git clone https://github.com/pollen-robotics/PyVESC.git
 pip3 install -e PyVESC/
 
 
-if PermissionError: [Errno 13] Permission denied: '/dev/serial/by-id/
-
-sudo chmod 666 /dev/ttyACM0
 
 sudo apt install python3-serial
 
@@ -25,3 +22,7 @@ sudo apt install python3-serial
 ### Insert raw into file zuuu_hal.py
 
 import serial
+
+### if PermissionError: [Errno 13] Permission denied: '/dev/serial/by-id/
+
+sudo chmod 666 /dev/ttyACM0
