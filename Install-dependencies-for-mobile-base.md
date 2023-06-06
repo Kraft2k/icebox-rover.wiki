@@ -22,6 +22,6 @@ sudo chmod 666 /dev/ttyACM0
 sudo apt install python3-serial
 
 
-insert raw in zuuu_hal.py
+### Insert raw into file zuuu_hal.py
 
 import serial
