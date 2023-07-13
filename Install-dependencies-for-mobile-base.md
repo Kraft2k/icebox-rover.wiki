@@ -14,6 +14,8 @@ git clone https://github.com/pollen-robotics/PyVESC.git
 
 pip3 install -e PyVESC/
 
+sudo apt -y install python3-rpi.gpio
+
 
 
 sudo apt install python3-serial
