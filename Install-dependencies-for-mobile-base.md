@@ -14,7 +14,11 @@ git clone https://github.com/pollen-robotics/PyVESC.git
 
 pip3 install -e PyVESC/
 
+for Paspberry PI
+
 sudo apt -y install python3-rpi.gpio
+
+
 
 
 
