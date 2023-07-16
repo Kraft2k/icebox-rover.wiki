@@ -11,6 +11,8 @@ MAVLink (Micro Air Vehicle Link) is a very lightweight messaging protocol for co
 
 OSD — On Screen Display
 
+SoM - System On Module
+
 FPV – first person’s view
 
 FPS - frames per second
