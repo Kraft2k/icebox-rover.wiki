@@ -1,3 +1,5 @@
+ADB  - Android Debug Bridge  is a versatile command-line tool that lets you communicate with a device.
+
 UAV - An unmanned aerial vehicle 
 
 UGV - An unmanned ground vehicles with [ackermann and differential](https://docs.px4.io/main/en/frames_rover/#rover-types) steering.
