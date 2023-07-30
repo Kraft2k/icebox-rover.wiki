@@ -1,5 +1,7 @@
 ADB  - Android Debug Bridge  is a versatile command-line tool that lets you communicate with a device.
 
+DNN - The trained deep neural networks 
+
 UAV - An unmanned aerial vehicle 
 
 UGV - An unmanned ground vehicles with [ackermann and differential](https://docs.px4.io/main/en/frames_rover/#rover-types) steering.
