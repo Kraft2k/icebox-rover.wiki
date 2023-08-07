@@ -12,6 +12,8 @@ ros2 topic info /segnet/class_mask
 
 ros2 interface show sensor_msgs/msg/Image
 
+ros2 topic echo /segnet/color_mask
+
 
 
 
