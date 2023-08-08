@@ -4,3 +4,6 @@ write ros2 node that subscribe to a /pose topic and publisher to a /cmd_vel topi
 
 
 and the Pose message actually comes from turtlesim_msgs.msg
+
+
+write ros2 Node that subscribe to a /class_mask topic by segnet Node with dataset DeepScene from package ros_deep_learning  move rover only on grass and trail
