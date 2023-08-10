@@ -7,3 +7,6 @@ and the Pose message actually comes from turtlesim_msgs.msg
 
 
 write ros2 Node that subscribe to a /class_mask topic by segnet Node with dataset DeepScene from package ros_deep_learning  move rover only on grass and trail
+
+
+write analize topic /class_mask by DNN infefence segenet Node for ros2
