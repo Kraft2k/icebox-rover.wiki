@@ -12,3 +12,6 @@ nvgstcapture-1.0
 
 nvgstcapture-1.0 --sensor-id=1
 
+
+video-viewer csi://0 --input-flip=rotate-180
+
