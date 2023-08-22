@@ -12,6 +12,8 @@ The [SUN RGB-D](http://rgbd.cs.princeton.edu/) dataset provides segmentation gro
 
 ros2 launch ros_deep_learning segnet.ros2.launch model_name:=fcn-resnet18-sun input:=csi://0 output:=display://0
 
+ros2 launch ros_deep_learning segnet.ros2.launch model_name:=fcn-resnet18-sun-640x512 input:=csi://0 output:=display://0
+
 
 
 
