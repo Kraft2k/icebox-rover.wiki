@@ -1,0 +1,70 @@
+on TElE2
+
+$ ssh ubuntu@192.168.0.185
+
+Run VPN
+
+# sudo su
+
+# cd /etc/wireguard
+
+# wg-quick up wgo
+
+$ ssh ubuntu@10.0.0.12
+
+
+$ sudo bluetoothctl
+
+PS4, last 4-digits 1268
+
+$ connect A0:5A:5C:B3:3A:75
+
+$ python3 ErcoleController.py
+
+
+
+$ ros2 launch rplidar_ros rplidar.launch.py
+
+
+$ ros2 launch ercole_bringup base.launch.py
+
+
+
+
+-----------------------------------------------------------------------------------------------
+
+For all ROS based use cases, the zuuu_hal node must be running :
+
+ros2 launch zuuu_hal hal.launch.py
+
+-----------------------------------------------------------------------------------------------
+
+Turn off Lidar Safety Mode
+
+ros2 service call /SetZuuuSafety zuuu_interfaces/srv/SetZuuuSafety "{safety_on: False}"
+
+-----------------------------------------------------------------------------------------------
+
+Turn on Front Lights
+
+ros2 service call /SetFrontLights zuuu_interfaces/srv/SetFrontLights "{front_lights_on: True}"
+
+-----------------------------------------------------------------------------------------------
+
+Sets a constant speed for a given duration.
+
+1. Go forward
+
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: -2.0, duration: 3.1415}"
+
+2. Go backward
+
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: 2.0, duration: 3.1415}"
+
+3. Right turn in place
+
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 2.0, y_vel: 0.0, rot_vel: 0.0, duration: 3.1415}"
+
+4. Left turn in place
+
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: -2.0, y_vel: 0.0, rot_vel: 0.0, duration: 3.1415}"
