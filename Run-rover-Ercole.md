@@ -4,11 +4,11 @@ $ ssh ubuntu@192.168.0.185
 
 Run VPN
 
-# sudo su
+sudo su
 
-# cd /etc/wireguard
+cd /etc/wireguard
 
-# wg-quick up wgo
+wg-quick up wgo
 
 $ ssh ubuntu@10.0.0.12
 
