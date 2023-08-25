@@ -34,7 +34,6 @@ Pinout for PCA9685
 
 Black - GND
 
-
 White - SCL
 
 Brown - SDA
