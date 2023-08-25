@@ -1,8 +1,8 @@
-on TElE2
+### on TElE2
 
 $ ssh ubuntu@192.168.0.185
 
-Run VPN
+### Run VPN
 
 sudo su
 
