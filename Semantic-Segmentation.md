@@ -28,6 +28,15 @@ ros2 interface show sensor_msgs/msg/Image
 
 ros2 topic echo /segnet/color_mask
 
+--------------------------------------------------------------------------------
+
+Pinout for PCA9685
+
+Black - GND
+White - SCL
+Brown - SDA
+Red   - VCC
+
 
 
 
