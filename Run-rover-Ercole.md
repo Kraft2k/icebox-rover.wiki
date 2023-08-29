@@ -32,9 +32,9 @@ $ python3 ErcoleController.py
 
 $ ros2 launch rplidar_ros rplidar.launch.py
 
-$ ros2 launch rplidar_a1_launch.py
+$ ros2 launch rplidar_ros rplidar_a1_launch.py
 
-$ ros2 launch view_rplidar_a1_launch.py
+$ ros2 launch rplidar_ros view_rplidar_a1_launch.py
 
 
 $ ros2 launch ercole_bringup base.launch.py
