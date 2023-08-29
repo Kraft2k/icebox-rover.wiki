@@ -2,6 +2,9 @@
 
 $ ssh ubuntu@192.168.0.185
 
+$ ssh ubuntu@192.168.0.103
+
+
 ### Run VPN
 
 sudo su
