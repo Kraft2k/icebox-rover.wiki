@@ -5,3 +5,7 @@ ros2 launch urdf_tutorial display.launch.py model:=08-macroed.urdf.xacro
 ### Generating graph in frames.pdf
 
 ros2 run tf2_tools view_frames
+
+
+
+colcon build --packages-select ercole_description --symlink-install
