@@ -9,3 +9,6 @@ ros2 run tf2_tools view_frames
 
 
 colcon build --packages-select ercole_description --symlink-install
+
+
+ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
