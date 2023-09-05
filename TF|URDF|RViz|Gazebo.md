@@ -10,5 +10,11 @@ ros2 run tf2_tools view_frames
 
 colcon build --packages-select ercole_description --symlink-install
 
+--------------------------------------------------------------------------------------------
+
 
 ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
+
+ros2 launch gazebo_ros gazebo.launch.py
+
+ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity ercole
