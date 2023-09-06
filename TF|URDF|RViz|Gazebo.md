@@ -27,3 +27,5 @@ ros2 launch ercole_bringup ercole_gazebo.launch.xml
 ### References
 
 https://classic.gazebosim.org/tutorials?tut=ros_gzplugins
+
+https://github.com/ros-simulation/gazebo_ros_pkgs
