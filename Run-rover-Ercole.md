@@ -70,7 +70,7 @@ Sets a constant speed for a given duration.
 
 1. Go forward
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: -0.5, duration: 3.1415}"
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: -0.5, duration: 1.1415}"
 
 2. Go backward
 
