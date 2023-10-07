@@ -1,0 +1,1 @@
+gazebo /usr/share/gazebo-11/worlds/seesaw.world
