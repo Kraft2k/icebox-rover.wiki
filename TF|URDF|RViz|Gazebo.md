@@ -25,8 +25,10 @@ ros2 launch ercole_bringup ercole_gazebo.launch.xml
 
 Contol the rover in Gazebo
 
+
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.5}, angular: {z: 0}}"
 
+### or
 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
@@ -36,6 +38,6 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
 https://classic.gazebosim.org/tutorials?tut=ros_gzplugins
 
-### or
+
 
 https://github.com/ros-simulation/gazebo_ros_pkgs
