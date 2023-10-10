@@ -61,7 +61,7 @@ if name == '__main__':
 This script creates a ROS 2 node that subscribes to the /cmd_vel topic, extracts linear and angular velocity components, calculates left and right wheel speeds based on the differential drive kinematics, and provides a placeholder for your motor control logic. You'll need to replace the motor control logic with code specific to your rover's hardware and control interface.
 Don't forget to adjust the wheel_radius, x_distance_wheels, and y_distance_wheels values according to your rover's specifications.
 
-### write code if motors control omly rear motors and front free
+### write code if motors control only rear motors and front free
 
 If you want to control only the rear motors of your 4WD differential drive rover and let the front wheels free (not powered), you can modify the previous code accordingly. In this case, you would only need to control the left and right rear motors. Here's the modified code:
 python
