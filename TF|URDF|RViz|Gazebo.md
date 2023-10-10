@@ -28,6 +28,9 @@ Contol the rover in Gazebo
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.5}, angular: {z: 0}}"
 
 
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+
 
 ### References
 
