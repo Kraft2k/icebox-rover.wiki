@@ -13,7 +13,7 @@ $ ssh ubuntu@192.168.0.185
 
 ### Run Orangepi
 
-$ ssh ubuntu@192.168.0.103
+$ ssh orangepi@192.168.0.103
 
 
 ### Run VPN on Raspberry PI
