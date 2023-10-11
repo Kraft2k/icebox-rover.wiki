@@ -63,6 +63,10 @@ For all ROS based use cases, the zuuu_hal node must be running :
 
 ros2 launch zuuu_hal hal.launch.py
 
+Control with keyboard on desktop
+
+ros2 run teleop_twist_keyboard teleop_twist_keyboard 
+
 -----------------------------------------------------------------------------------------------
 
 Turn off Lidar Safety Mode
