@@ -1,3 +1,9 @@
+
+
+sudo service ssh status
+
+sudo service ssh start
+
 ### on TElE2
 
 ### Run Raspberry Pi
@@ -74,16 +80,16 @@ Sets a constant speed for a given duration.
 
 1. Go forward
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: -0.5, duration: 1.1415}"
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.11, y_vel: 0.0, rot_vel: 0.0, duration: 1.1415}"
 
 2. Go backward
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: 0.5, duration: 1.1415}"
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: -0.11, y_vel: 0.0, rot_vel: 0.0, duration: 1.1415}"
 
 3. Right turn in place
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: -0.11, y_vel: 0.0, rot_vel: 0.0, duration: 3.1415}"
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: 0.5, duration: 3.1415}"
 
 4. Left turn in place
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.11, y_vel: 0.0, rot_vel: 0.0, duration: 3.1415}"
+ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.0, y_vel: 0.0, rot_vel: -0.5, duration: 3.1415}"
