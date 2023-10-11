@@ -1,3 +1,4 @@
+### IF ssh: connect to host 192.168.XXX.XXX port 22: Connection refused
 
 
 sudo service ssh status
