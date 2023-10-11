@@ -3,3 +3,6 @@
 ros2 run twist_mux twist_mux --ros-args --params-file ./src/articubot_one/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped
 
 ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
+
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=true
+
