@@ -129,7 +129,7 @@ def ik_vel(self, x_vel: float, y_vel: float, rot_vel: float) -> List[float]:
             rot (float): rotational speed (rad/s). Positive counter-clock wise.
         """
         wheel_rot_speed_back = 0
-        wheel_rot_speed_right = (x_vel + rot_vel * self.x_separation_wheels/2) / self.wheel_radius
-        wheel_rot_speed_left = (x_vel + rot_vel * self.x_separation_wheels/2) / self.wheel_radius
+        wheel_rot_speed_right = (x_vel + rot_vel * self.y_distance_wheels/2) / self.wheel_radius
+        wheel_rot_speed_left = (x_vel - rot_vel * self.y_distance_wheels/2) / self.wheel_radius
 
         return [wheel_rot_speed_back, wheel_rot_speed_right, wheel_rot_speed_left]
