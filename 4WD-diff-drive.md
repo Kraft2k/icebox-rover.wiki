@@ -122,7 +122,8 @@ In this modified code, we calculate the left and right wheel speeds based on the
 
 
 def ik_vel(self, x_vel: float, y_vel: float, rot_vel: float) -> List[float]:
-        """Takes 2 linear speeds and 1 rot speed (robot's egocentric frame) and outputs the rotational speed (rad/s) of each of the 3 motors in an omni setup
+
+        """Takes 2 linear speeds and 1 rot speed (robot's egocentric frame) and outputs the rotational speed (rad/s) of each of the 3 motors   in an omni setup
 
         Args:
             x (float): x speed (m/s). Positive "in front" of the robot.
