@@ -119,9 +119,10 @@ if name == '__main__':
     main()
 In this modified code, we calculate the left and right wheel speeds based on the command velocity and apply motor control only to the rear wheels, leaving the front wheels free to rotate without being powered. You will need to implement the specific motor control logic for the rear wheels according to your rover's hardware and control interface.
 
+
+
 def ik_vel(self, x_vel: float, y_vel: float, rot_vel: float) -> List[float]:
-        """Takes 2 linear speeds and 1 rot speed (robot's egocentric frame) and outputs the rotational speed (rad/s)
-        of each of the 3 motors in an omni setup
+        """Takes 2 linear speeds and 1 rot speed (robot's egocentric frame) and outputs the rotational speed (rad/s) of each of the 3 motors in an omni setup
 
         Args:
             x (float): x speed (m/s). Positive "in front" of the robot.
@@ -129,7 +130,7 @@ def ik_vel(self, x_vel: float, y_vel: float, rot_vel: float) -> List[float]:
             rot (float): rotational speed (rad/s). Positive counter-clock wise.
         """
         wheel_rot_speed_back = 0
-        wheel_rot_speed_right = (x_vel + rot_vel * self.y_distance_wheels/2) / self.wheel_radius
-        wheel_rot_speed_left = (x_vel - rot_vel * self.y_distance_wheels/2) / self.wheel_radius
+        wheel_rot_speed_right = (x_vel + rot_vel * self.omnibase.y_distance_wheels/2) / self.omnibase.wheel_radius
+        wheel_rot_speed_left = (x_vel - rot_vel * self.omnibase.y_distance_wheels/2) / self.omnibase.wheel_radius
 
         return [wheel_rot_speed_back, wheel_rot_speed_right, wheel_rot_speed_left]
