@@ -9,7 +9,7 @@ right motors: 16
 
 Go forward
 
-ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.23, y_vel: 0.0, rot_vel: 0.0, duration: 1.1415}"
+    ros2 service call /SetSpeed zuuu_interfaces/srv/SetSpeed "{x_vel: 0.23, y_vel: 0.0, rot_vel: 0.0, duration: 1.1415}"
 
 Go backward
 
