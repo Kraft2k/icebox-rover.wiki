@@ -1,4 +1,6 @@
 vescID
 
-left local
-right 16
+left motors local
+
+
+right motors 16
