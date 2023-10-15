@@ -61,11 +61,19 @@ $ ros2 launch ercole_bringup base.launch.py
 
 For all ROS based use cases, the zuuu_hal node must be running :
 
+ros2 run zuuu_hal hal
+
+or
+
 ros2 launch zuuu_hal hal.launch.py
 
 Control with keyboard on desktop
 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard 
+
+or a joystick
+
+ros2 run zuuu_hal teleop_joy
 
 -----------------------------------------------------------------------------------------------
 
