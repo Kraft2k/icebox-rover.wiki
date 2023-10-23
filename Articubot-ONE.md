@@ -9,5 +9,8 @@ ros2 run twist_mux twist_mux --ros-args --params-file ./src/articubot_one/config
 
 ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
 
+
+rviz2 -d src/articubot_one/config/main.rviz
+
 ros2 launch nav2_bringup navigation_launch.py use_sim_time:=true
 
