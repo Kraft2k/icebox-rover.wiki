@@ -12,5 +12,9 @@ ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds
 
 rviz2 -d src/articubot_one/config/main.rviz
 
+
+ros2 launch slam_toolbox online_async_launch.py params_file:=./src/articubot_one/config/mapper_params_online_async.yaml use_sim_time:=true
+
+
 ros2 launch nav2_bringup navigation_launch.py use_sim_time:=true
 
