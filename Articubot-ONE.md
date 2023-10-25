@@ -1,5 +1,7 @@
 ### Install ROS packages
 
+sudo apt install ros-foxy-gazebo-ros-pkgs
+
 sudo apt install ros-foxy-slam-toolbox
 
 sudo apt install ros-foxy-ros2-control ros-foxy-ros2-controllers ros-foxy-gazebo-ros2-control
