@@ -1,4 +1,6 @@
+### Install ROS packages
 
+sudo apt install ros-foxy-slam-toolbox
 
 sudo apt install ros-foxy-twist-mux
 
