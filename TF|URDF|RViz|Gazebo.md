@@ -14,9 +14,13 @@ colcon build --packages-select ercole_description --symlink-install
 
 ### in first terminal
 
-ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
+~ros2_ws/src/ercole_desription/urdf: ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
+
+### in second terminal 
 
 ros2 launch gazebo_ros gazebo.launch.py
+
+### in third terminal
 
 ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity ercole
 
