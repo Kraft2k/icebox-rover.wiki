@@ -35,7 +35,7 @@ ros2 launch ercole_bringup ercole_gazebo.launch.xml
 
 # Run model in RVIZ
 
-rviz2 -d src/ercole_description/rviz/main.rviz
+rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
 
 
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.5}, angular: {z: 0}}"
