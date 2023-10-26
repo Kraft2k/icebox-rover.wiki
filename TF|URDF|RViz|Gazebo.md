@@ -25,6 +25,8 @@ ros2 launch gazebo_ros gazebo.launch.py
 ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity ercole
 
 
+
+
 ros2 launch ercole_bringup ercole_gazebo.launch.xml
 
 Contol the rover in Gazebo
