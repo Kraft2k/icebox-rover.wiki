@@ -31,18 +31,18 @@ ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity ercole
 
 ros2 launch ercole_bringup ercole_gazebo.launch.xml
 
-### Contol the rover in Gazebo
-
-# Run model in RVIZ
-
-rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
-
+### Control the rover in Gazebo
 
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.5}, angular: {z: 0}}"
 
 ### or
 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+### Run model in RVIZ
+
+rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
+
 
 
 
