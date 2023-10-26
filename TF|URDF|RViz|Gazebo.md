@@ -27,7 +27,7 @@ ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity ercole
 ----------------------------------------------------------------------------
 
 
-### Launch 
+### Launch all
 
 ros2 launch ercole_bringup ercole_gazebo.launch.xml
 
@@ -44,7 +44,10 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
 
 
+### Launch real rover
+
 ros2 launch ercole_description launch_ercole.launch.py
+
 
 
 
