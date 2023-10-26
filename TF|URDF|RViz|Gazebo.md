@@ -44,6 +44,8 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
 
 
+ros2 launch ercole_description launch_ercole.launch.py
+
 
 
 ### References
