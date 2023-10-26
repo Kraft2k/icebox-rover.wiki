@@ -14,7 +14,7 @@ colcon build --packages-select ercole_description --symlink-install
 
 ### in first terminal
 
-~ros2_ws/src/ercole_desription/urdf: ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
+~ros2_ws/src/ercole_description/urdf$ ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro ercole.urdf.xacro)"
 
 ### in second terminal 
 
