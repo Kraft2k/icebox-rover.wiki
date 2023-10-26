@@ -7,6 +7,7 @@ ros2 launch urdf_tutorial display.launch.py model:=08-macroed.urdf.xacro
 ros2 run tf2_tools view_frames
 
 
+### Build only package ercole_description
 
 colcon build --packages-select ercole_description --symlink-install
 
