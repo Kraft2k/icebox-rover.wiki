@@ -47,17 +47,21 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
 rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
 
+
+***
+
+
 ### Launch simulation mode
 
 ros2 launch ercole_description launch_sim.launch.py
 
 
-***
-
-
 ### Launch real rover
 
 ros2 launch ercole_description launch_ercole.launch.py
+
+
+***
 
 
 
