@@ -64,7 +64,7 @@ ros2 launch ercole_description launch_ercole.launch.py
 ***
 
 
-
+ros2 run twist_mux twist_mux --ros-args --params-file ./src/ercole_description/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped
 
 
 
