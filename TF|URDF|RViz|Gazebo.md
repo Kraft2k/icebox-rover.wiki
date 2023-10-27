@@ -53,7 +53,7 @@ rviz2 -d ros2_ws/src/ercole_description/rviz/main.rviz
 
 ### Launch simulation mode
 
-ros2 launch ercole_description launch_sim.launch.py
+ros2 launch ercole_description launch_sim.launch.py world:=./src/ercole_description/worlds/obstacles.world
 
 
 ### Launch real rover
