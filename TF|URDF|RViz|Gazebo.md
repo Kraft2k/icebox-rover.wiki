@@ -63,8 +63,19 @@ ros2 launch ercole_description launch_ercole.launch.py
 
 ***
 
+## Robot navigation with NAV2
+
+### in first terminal
 
 ros2 run twist_mux twist_mux --ros-args --params-file ./src/ercole_description/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped
+
+### in second terminal 
+
+ros2 launch ercole_description launch_sim.launch.py world:=./src/ercole_description/worlds/obstacles.world
+
+### in third terminal
+
+ros2 launch slam_toolbox online_async_launch.py params_file:=./src/articubot_one/config/mapper_params_online_async.yaml use_sim_time:=true
 
 
 
