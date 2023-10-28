@@ -77,8 +77,9 @@ ros2 launch ercole_description launch_sim.launch.py world:=./src/ercole_descript
 
 ros2 launch slam_toolbox online_async_launch.py params_file:=./src/ercole_description/config/mapper_params_online_async.yaml use_sim_time:=true
 
+### Test joystisck
 
-ros2 launch ercole_description joystick.launch.py
+ros2 launch ercole_description  test_joystick.launch.py
 
 
 ### References
