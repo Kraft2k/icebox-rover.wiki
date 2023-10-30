@@ -82,6 +82,11 @@ ros2 launch slam_toolbox online_async_launch.py params_file:=./src/ercole_descri
 ros2 launch ercole_description  test_joystick.launch.py
 
 
+
+ros2 run nav2_map_server map_server -p yaml_file_name:=my_map_save.yaml -p use_sim_time:=true 
+
+
+
 ### References
 
 https://classic.gazebosim.org/tutorials?tut=ros_gzplugins
