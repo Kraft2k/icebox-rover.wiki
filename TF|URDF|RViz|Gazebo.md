@@ -83,7 +83,10 @@ ros2 launch ercole_description  test_joystick.launch.py
 
 
 
-ros2 run nav2_map_server map_server -p yaml_file_name:=my_map_save.yaml -p use_sim_time:=true 
+ros2 run nav2_map_server map_server -p yaml_filename:=my_map_save.yaml -p use_sim_time:=true 
+
+
+
 
 
 
