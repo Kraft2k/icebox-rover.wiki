@@ -71,7 +71,9 @@ Control with keyboard on desktop
 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard 
 
-or a joystick
+or a joystick on orangepi
+
+ros2 launch zuuu_hal test_joystick.launch.py
 
 ros2 run zuuu_hal teleop_joy
 
