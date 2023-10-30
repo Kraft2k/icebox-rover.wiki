@@ -5,7 +5,7 @@ sudo service ssh status
 
 sudo service ssh start
 
-### on TElE2
+
 
 ### Run Raspberry Pi
 
