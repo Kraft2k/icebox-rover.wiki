@@ -1,5 +1,7 @@
 sudo apt install ros-humble-urdf-tutorial
 
+sudo apt install ros-humble-tf2-tools
+
 
 cd /opt/ros/humble/share/urdf_tutorial/urdf
 
