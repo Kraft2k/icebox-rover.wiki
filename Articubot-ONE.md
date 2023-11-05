@@ -9,6 +9,8 @@ sudo apt install ros-foxy-ros2-control ros-foxy-ros2-controllers ros-foxy-gazebo
 sudo apt install ros-foxy-twist-mux
 
 
+colcon build --packages-select articubot_one
+
 ### Navigation with NAV2 and ROS
 
 ros2 launch articubot_one rsp.launch.py use_sim_time:=true
