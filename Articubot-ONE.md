@@ -24,6 +24,15 @@ ros2 run twist_mux twist_mux --ros-args --params-file ./src/articubot_one/config
 
 ros2 launch articubot_one launch_sim.launch.py world:=./src/articubot_one/worlds/obstacles.world
 
+ros2 control list_hardware_interfaces
+
+ros2 run controller_manager spawner.py diff_cont
+
+ros2 run controller_manager spawner.py joint_broad
+
+ros2 control list_controllers 
+
+
 
 rviz2 -d src/articubot_one/config/main.rviz
 
