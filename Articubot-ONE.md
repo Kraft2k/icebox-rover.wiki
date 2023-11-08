@@ -32,6 +32,7 @@ ros2 run controller_manager spawner.py joint_broad
 
 ros2 control list_controllers 
 
+ros2 run cotroller_manager ros2_control_node --ros-args --params-file:=/home/kraft/ros2_ws/install/articubot_one/share/articubot_one/config/my_controllers.yaml
 
 
 rviz2 -d src/articubot_one/config/main.rviz
