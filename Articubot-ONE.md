@@ -37,6 +37,8 @@ ros2 run controller_manager ros2_control_node --ros-args --params-file /home/kra
 
 rviz2 -d src/articubot_one/config/main.rviz
 
+ros2 run rviz2 rviz2 -d src/articubot_one/config/main.rviz --ros-args -p use_sim_time:=true
+
 
 ros2 launch slam_toolbox online_async_launch.py params_file:=./src/articubot_one/config/mapper_params_online_async.yaml use_sim_time:=true
 
