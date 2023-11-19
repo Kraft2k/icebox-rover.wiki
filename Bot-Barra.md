@@ -7,3 +7,6 @@ ssh kraft@192.168.0.186
 sudo chmod 666 /dev/ttyACM0
 
 sudo chmod 666 /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0
+
+
+colcon build --packages-select articubot_one
