@@ -10,3 +10,8 @@ sudo chmod 666 /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Cont
 
 
 colcon build --packages-select articubot_one
+
+sudo bluetoothctl
+
+
+connect 90:E9:D2:3B:C6:AF
