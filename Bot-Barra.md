@@ -24,3 +24,6 @@ ros2 launch articubot_one launch_robot.launch.py
 
 ros2 launch articubot_one rplidar.launch.py
 
+
+ros2 launch slam_toolbox online_async_launch.py params_file:=./src/articubot_one/config/mapper_params_online_async.yaml use_sim_time:=false
+
