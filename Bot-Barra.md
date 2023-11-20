@@ -21,3 +21,6 @@ ros2 run zuuu_hal hal
 
 ros2 launch articubot_one launch_robot.launch.py
 
+
+ros2 launch articubot_one rplidar.launch.py
+
