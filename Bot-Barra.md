@@ -18,3 +18,6 @@ connect 90:E9:D2:3B:C6:AF
 
 
 ros2 run zuuu_hal hal
+
+ros2 launch articubot_one launch_robot.launch.py
+
