@@ -21,8 +21,6 @@ ros2 run zuuu_hal hal
 
 ros2 launch barra_description launch_robot.launch.py
 
-ros2 launch ercole_description launch_robot.launch.py
-
 
 ros2 launch barra_description rplidar.launch.py
 
