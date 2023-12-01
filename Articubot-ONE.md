@@ -48,4 +48,4 @@ ros2 launch slam_toolbox online_async_launch.py params_file:=./src/articubot_one
 
 ros2 launch nav2_bringup navigation_launch.py use_sim_time:=true
 
-ros2 run v4l2_camera v4l2_camera_node --ros-args -p image_size:=[640,480] -p camera_frame_id:=camera_link_optical
+ros2 run v4l2_camera v4l2_camera_node --ros-args -p image_size:="[640,480]" -p camera_frame_id:=camera_link_optical
