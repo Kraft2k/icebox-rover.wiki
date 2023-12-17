@@ -2,7 +2,7 @@
 
 pip3 install opencv-contrib-python
 
-### If 
+### If Error:
 
 AttributeError: module 'cv2.aruco' has no attribute 'DetectorParameters_create'
 
