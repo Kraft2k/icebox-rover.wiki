@@ -8,5 +8,11 @@ AttributeError: module 'cv2.aruco' has no attribute 'DetectorParameters_create'
 
 pip3 install opencv-contrib-python==4.6.0.66
 
+### Fiducial slam, only ROS1
 
 https://github.com/UbiquityRobotics/fiducials?tab=readme-ov-file
+
+
+
+
+ros2 run ros2_aruco aruco_node --ros-args --remap image_topic:=/color/image_raw
