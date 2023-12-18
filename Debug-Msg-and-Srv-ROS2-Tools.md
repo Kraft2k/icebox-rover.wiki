@@ -24,6 +24,10 @@ realsense2_camera_msgs/msg/IMUInfo
 
 realsense2_camera_msgs/msg/Metadata
 
+### Show interface only package aruco_interfaces
+
+ros2 interface package aruco_interfaces
+
 ### Interface show
 
 ros2 interface show aruco_interfaces/msg/ArucoMarkers
