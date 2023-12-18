@@ -15,4 +15,9 @@ https://github.com/UbiquityRobotics/fiducials?tab=readme-ov-file
 
 
 
+https://github.com/JMU-ROBOTICS-VIVA/ros2_aruco
+
+
+
+
 ros2 run ros2_aruco aruco_node --ros-args --remap image_topic:=/color/image_raw
