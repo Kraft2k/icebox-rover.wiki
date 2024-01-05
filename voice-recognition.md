@@ -11,6 +11,6 @@ pip3 install vosk
 sudo apt install python3-pyaudio
 
 
-### Models Downlo1d
+### Models Download
 
 https://alphacephei.com/vosk/models
