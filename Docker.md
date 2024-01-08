@@ -31,7 +31,7 @@ docker image pull ros:humble
 
 ### Run container
 
-doker run -it ros:humble
+docker run -it ros:humble
 
 ls /opt/ros
 
@@ -42,5 +42,19 @@ docker ps
 docker ps -a
 
 cd Docker_project/
+
+docker image build -t my_image .
+
+docker images
+
+
+
+Sharing files with container
+
+~/Desktop/my_code$ docker run -it -v $PWD/source:/my_source_code my_image
+
+
+
+
 
 
