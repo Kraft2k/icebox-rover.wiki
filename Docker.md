@@ -1,3 +1,27 @@
+
+
+
+https://docs.docker.com/engine/install/ubuntu/
+
+### Install Docker
+
+curl -fsSL https://get.docker.com -o get-docker.sh
+
+sudo sh get-docker.sh
+
+### Create the docker group.
+
+sudo groupadd docker
+
+### Add your user to the docker group.
+
+sudo usermod -aG docker $USER
+
+### Test
+systemctl is-enabled docker
+
+reboot
+
 sudo docker image ls
 
 ### Download image ros2 humble
