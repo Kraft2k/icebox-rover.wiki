@@ -43,13 +43,17 @@ docker ps -a
 
 cd Docker_project/
 
+### Create custom image  
+
 docker image build -t my_image .
 
 docker images
 
+### Run container
 
+docker run -it my_image
 
-Sharing files with container
+### Sharing files with container
 
 ~/Desktop/my_code$ docker run -it -v $PWD/source:/my_source_code my_image
 
