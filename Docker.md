@@ -57,8 +57,6 @@ docker run -it my_image
 
 ~/Desktop/my_code$ docker run -it -v $PWD/source:/my_source_code my_image
 
-
-
-
+~/Desktop/my_code$ docker run -it --user ros -v $PWD/source:/my_source_code my_image
 
 
