@@ -21,7 +21,9 @@ systemctl is-enabled docker
 
 reboot
 
-sudo docker image ls
+docker run hello-world
+
+docker image ls
 
 ### Download image ros2 humble
 
