@@ -1,9 +1,8 @@
 ### Install Docker Engine for arm64
 
-
 https://docs.docker.com/engine/install/ubuntu/
 
-### Install Docker
+### Install for amd64
 
 curl -fsSL https://get.docker.com -o get-docker.sh
 
