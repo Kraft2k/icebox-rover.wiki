@@ -36,3 +36,11 @@ doker run -it ros:humble
 ls /opt/ros
 
 lsb_release -a
+
+
+
+docker ps
+
+docker ps -a
+
+
