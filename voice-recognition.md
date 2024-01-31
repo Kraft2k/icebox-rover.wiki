@@ -1,4 +1,4 @@
-### For Wondows
+### For Windows
 
 pip install vosk
 
