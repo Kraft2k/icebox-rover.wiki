@@ -10,4 +10,6 @@ rostopic echo /ublox/fix
 
 rostopic info /ublox/fix
 
+https://www.ardusimple.com/how-to-use-ardusimple-rtk-receivers-and-get-gps-data-in-ros/
+
 
