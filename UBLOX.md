@@ -12,4 +12,7 @@ rostopic info /ublox/fix
 
 https://www.ardusimple.com/how-to-use-ardusimple-rtk-receivers-and-get-gps-data-in-ros/
 
+sudo apt install ros-foxy-ublox
+
+
 
