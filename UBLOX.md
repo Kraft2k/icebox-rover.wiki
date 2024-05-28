@@ -4,6 +4,11 @@ sudo apt install ros-noetic-ublox
 
 sudo chmod 666 /dev/ttyACM0
 
+for Barra
+
+sudo chmod 666 /dev/serial/by-id/usb-u-blox_AG_C099__ZED-F9P_DBUCVNYR-if00-port0
+
+
 roslaunch ublox_gps ublox_device.launch param_file_name:=zed_f9p
 
 rostopic echo /ublox/fix
