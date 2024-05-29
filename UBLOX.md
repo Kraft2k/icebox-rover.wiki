@@ -23,6 +23,8 @@ sudo apt install ros-foxy-ublox
 
 sudo chmod 666 /dev/ttyACM0
 
+ros2 launch ublox_gps ublox_gps_node-launch.py
+
 
 
 https://gis-lab.info/qa/great-circles.html
