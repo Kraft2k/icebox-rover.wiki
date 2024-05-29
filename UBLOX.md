@@ -25,3 +25,8 @@ sudo chmod 666 /dev/ttyACM0
 
 
 
+https://gis-lab.info/qa/great-circles.html
+
+
+
+
