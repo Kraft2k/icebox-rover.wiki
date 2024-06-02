@@ -30,7 +30,7 @@ ros2 launch ublox_gps ublox_gps_node-launch.py
 https://gis-lab.info/qa/great-circles.html
 
 
-sudo apt install ros-humble-ublox
+git clone https://github.com/ros-drivers/nmea_msgs.git
 
 
 
