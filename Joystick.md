@@ -7,6 +7,12 @@ sudo apt install joystick jstest-gtk evtest
 
 ros2 run joy joy_enumerate_devices
 
+
+https://github.com/joshnewans/joy_tester.git
+
+colcon build --packages-select joy_tester
+
+
 ### Run Joystick Node
 
 ros2 run joy joy_node
