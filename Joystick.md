@@ -20,3 +20,8 @@ ros2 run joy joy_node
 ### Test axis and buttons
 
 ros2 run joy_tester test_joy
+
+### Install teleop-twist-joy
+
+apt-get install ros-foxy-teleop-twist-joy
+
