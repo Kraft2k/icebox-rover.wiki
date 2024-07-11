@@ -2,14 +2,16 @@ cd /etc/systemd/system
 
 vim realsense.service
 
-### Paste this text
+### Paste this text in file realsense.service
 
 [Unit]
+
 Description=ROS 2 Run Realsense Camera Node
 
 After=network.target
 
 [Service]
+
 Type=simple
 
 Environment="SHELL=/bin/bash"
@@ -25,6 +27,7 @@ User=orangepi
 WorkingDirectory=/home/orangepi
 
 [Install]
+
 WantedBy=multi-user.target
 
 sudo systemctl daemon-reload
