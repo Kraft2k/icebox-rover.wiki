@@ -4,6 +4,8 @@ vim realsense.service
 
 ### Paste this text in file realsense.service
 
+____________________________________________
+
 [Unit]
 
 Description=ROS 2 Run Realsense Camera Node
@@ -29,6 +31,8 @@ WorkingDirectory=/home/orangepi
 [Install]
 
 WantedBy=multi-user.target
+
+____________________________________________
 
 sudo systemctl daemon-reload
 
