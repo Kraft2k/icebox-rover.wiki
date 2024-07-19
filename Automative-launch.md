@@ -79,3 +79,14 @@ WantedBy=multi-user.target
 sudo chmod 600 /etc/wireguard/wg0.conf
 
 sudo chown root:root /etc/wireguard/wg0.conf
+
+sudo systemctl daemon-reload
+
+sudo systemctl start vpn_on.service
+
+sudo systemctl status vpn_on.service
+
+
+### Enable start by boot system
+
+sudo systemctl enable realsense.service
