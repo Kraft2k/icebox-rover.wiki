@@ -48,6 +48,34 @@ sudo systemctl enable realsense.service
 
 # Run VPN client
 
+cd /etc/systemd/system
+
+vim vpn_on.service
+
+[Unit]
+
+Description=On VPN service
+
+After=network.target
+
+[Service]
+
+ExecStart=/usr/bin/bash -c 'wg-quick up /etc/wireguard/wg0.conf'
+
+ExecStop=/usr/bin/bash -c 'wg-quick down /etc/wireguard/wg0.conf'
+
+Restart=on-failure
+
+RestartSec=5
+
+[Install]
+
+WantedBy=multi-user.target
+
+
+
+### Change 
+
 sudo chmod 600 /etc/wireguard/wg0.conf
 
 sudo chown root:root /etc/wireguard/wg0.conf
