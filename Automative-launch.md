@@ -46,4 +46,8 @@ sudo systemctl stop realsense.service
 
 sudo systemctl enable realsense.service
 
+# Run VPN client
 
+sudo chmod 600 /etc/wireguard/wg0.conf
+
+sudo chown root:root /etc/wireguard/wg0.conf
