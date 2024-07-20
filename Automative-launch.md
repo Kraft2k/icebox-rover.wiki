@@ -89,4 +89,4 @@ sudo systemctl status vpn_on.service
 
 ### Enable start by boot system
 
-sudo systemctl enable realsense.service
+sudo systemctl enable vpn_on.service
