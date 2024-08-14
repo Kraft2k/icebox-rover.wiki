@@ -1,3 +1,8 @@
+### Control keyboard
+
+
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
 ### Install packages
 
 sudo apt install joystick jstest-gtk evtest
