@@ -52,7 +52,7 @@ Environment="SHELL=/bin/bash"
 
 Environment="HOME=/home/ubuntu
 
-ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/orangepi/ros2_ws/install/setup.bash; ros2 run mobile_base_unit wandering'
+ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/ubuntu/ros2_ws/install/setup.bash; ros2 run mobile_base_unit wandering'
 
 Restart=on-failure
 
