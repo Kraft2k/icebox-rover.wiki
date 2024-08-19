@@ -56,7 +56,8 @@ ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/oran
 
 Restart=on-failure
 
-User=orangepi
+User=ubuntu
+
 
 WorkingDirectory=/home/ubuntu
 
