@@ -66,6 +66,38 @@ WantedBy=multi-user.target
 
 ____________________________________________
 
+### Paste this text in file auto_control.service
+
+____________________________________________
+
+[Unit]
+
+Description=ROS 2 Run Manual Control
+
+After=network.target
+
+[Service]
+
+Type=simple
+
+Environment="SHELL=/bin/bash"
+
+Environment="HOME=/home/orangepi
+
+ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/orangepi/ros2_ws/install/setup.bash; ros2 launch barra_description joystick.launch.py'
+
+Restart=on-failure
+
+User=orangepi
+
+WorkingDirectory=/home/orangepi
+
+[Install]
+
+WantedBy=multi-user.target
+
+____________________________________________
+
 
 
 
