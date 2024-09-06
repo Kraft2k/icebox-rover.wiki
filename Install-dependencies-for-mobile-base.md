@@ -32,3 +32,22 @@ import serial
 ### if PermissionError: [Errno 13] Permission denied: '/dev/serial/by-id/
 
 sudo chmod 666 /dev/ttyACM0
+
+
+
+git clone https://github.com/Kraft2k/units_interfaces.git
+
+
+colcon build --packages-select unit_interfaces
+
+pip install --upgrade empy==3.3.4
+
+pip install catkin_pkg
+
+pip install lark
+
+
+git clone https://github.com/Kraft2k/mobile_base_unit.git
+
+
+
