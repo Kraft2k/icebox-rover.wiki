@@ -25,7 +25,7 @@ sudo apt -y install python3-rpi.gpio
 sudo apt install python3-serial
 
 
-### Insert raw into file zuuu_hal.py
+### Insert raw into file mobile_base.py
 
 import serial
 
