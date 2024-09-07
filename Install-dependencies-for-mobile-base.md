@@ -35,6 +35,8 @@ import serial
 
 sudo chmod 666 /dev/ttyACM0
 
+sudo chmod 666 /dev/serial/by-id/usb-STMicroelectronics_ChibiOS_RT_Virtual_COM_Port_304-if00
+
 
 
 git clone https://github.com/Kraft2k/units_interfaces.git
