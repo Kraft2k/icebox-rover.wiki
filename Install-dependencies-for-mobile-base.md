@@ -11,9 +11,9 @@ pip3 install transforms3d
 ### Clone and install our custom version of PyVESC:
 
 git clone https://github.com/pollen-robotics/PyVESC.git
+cd PyVESC/
 
-pip3 install -e PyVESC/
-
+pip install .
 for Paspberry PI
 
 sudo apt -y install python3-rpi.gpio
