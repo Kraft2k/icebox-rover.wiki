@@ -16,10 +16,11 @@ cd PyVESC/
 
 pip install .
 
+find . -name 'pyvesc*'
+
 ### for Paspberry PI
 
 sudo apt -y install python3-rpi.gpio
-
 
 
 
@@ -44,11 +45,11 @@ git clone https://github.com/Kraft2k/units_interfaces.git
 
 colcon build --packages-select unit_interfaces
 
+### if error
+
 pip install --upgrade empy==3.3.4
 
-pip install catkin_pkg
 
-pip install lark
 
 
 git clone https://github.com/Kraft2k/mobile_base_unit.git
