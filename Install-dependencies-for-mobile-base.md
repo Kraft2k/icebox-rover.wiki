@@ -8,7 +8,7 @@ sudo apt install ros-foxy-tf-transformations
 
 pip3 install transforms3d
 
-### Clone and install our custom version of PyVESC:
+### Clone and install custom version of PyVESC from pollen-robotics:
 
 git clone https://github.com/pollen-robotics/PyVESC.git
 
