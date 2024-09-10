@@ -147,7 +147,8 @@ RestartSec=5
 WantedBy=multi-user.target
 
 ### on robot Boris
-Unit]
+
+[Unit]
 
 Description=On VPN service
 
