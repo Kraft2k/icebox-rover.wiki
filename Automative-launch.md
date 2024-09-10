@@ -146,6 +146,26 @@ RestartSec=5
 
 WantedBy=multi-user.target
 
+### on robot Boris
+Unit]
+
+Description=On VPN service
+
+After=network.target
+
+[Service]
+
+ExecStart=/usr/bin/bash -c 'wg-quick up /etc/wireguard/wg0.conf'
+
+Restart=on-failure
+
+RestartSec=5
+
+[Install]
+
+WantedBy=multi-user.target
+
+ 
 
 
 ### Change 
