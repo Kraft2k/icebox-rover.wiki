@@ -17,6 +17,8 @@ ros2 launch ros_deep_learning segnet.ros2.launch model_name:=fcn-resnet18-sun in
 
 ros2 launch ros_deep_learning segnet.ros2.launch model_name:=fcn-resnet18-sun-640x512 input:=csi://0 output:=display://0
 
+ros2 launch ros_deep_learning segnet.ros2.launch model_name:=fcn-resnet18-sun-512x400 input:=csi://0 output:=display://0
+
 
 -----------------------------------------------------------------------------------------------------------------------
 
