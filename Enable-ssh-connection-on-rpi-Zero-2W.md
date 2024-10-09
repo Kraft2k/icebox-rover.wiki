@@ -28,3 +28,7 @@ PasswordAuthentication yes
 KbdInteractiveAuthentication yes
 
 ______________________________________________________________________
+
+sudo systemctl restart ssh
+
+sudo systemctl restart sshh
