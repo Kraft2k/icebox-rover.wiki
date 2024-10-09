@@ -31,4 +31,4 @@ ______________________________________________________________________
 
 sudo systemctl restart ssh
 
-sudo systemctl restart sshh
+sudo systemctl restart sshd
