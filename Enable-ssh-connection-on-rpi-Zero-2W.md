@@ -4,6 +4,8 @@ cd /etc/ssh
 
 vim sshd_config
 
+_________________________________________________________________
+
 
 #Authentication:
 
@@ -24,3 +26,5 @@ PasswordAuthentication yes
 #some PAM modules and threads)
 
 KbdInteractiveAuthentication yes
+
+______________________________________________________________________
