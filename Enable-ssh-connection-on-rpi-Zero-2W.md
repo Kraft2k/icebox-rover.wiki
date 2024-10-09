@@ -12,8 +12,8 @@ PasswordAuthentication yes
 
 #PermitEmptyPasswords no
 
-# Change to yes to enable challenge-response passwords (beware issues with
+#Change to yes to enable challenge-response passwords (beware issues with
 
-# some PAM modules and threads)
+#some PAM modules and threads)
 
 KbdInteractiveAuthentication yes
