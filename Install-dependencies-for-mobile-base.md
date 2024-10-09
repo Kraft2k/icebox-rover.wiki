@@ -43,7 +43,7 @@ sudo chmod 666 /dev/serial/by-id/usb-STMicroelectronics_ChibiOS_RT_Virtual_COM_P
 git clone https://github.com/Kraft2k/units_interfaces.git
 
 
-colcon build --packages-select unit_interfaces
+colcon build --packages-select units_interfaces
 
 ### if error
 
