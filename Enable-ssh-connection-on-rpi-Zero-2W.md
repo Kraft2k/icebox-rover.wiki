@@ -1,0 +1,19 @@
+# Authentication:
+
+#LoginGraceTime 2m
+
+### PermitRootLogin prohibit-password
+
+................
+
+# To disable tunneled clear text passwords, change to no here!
+
+### PasswordAuthentication yes
+
+#PermitEmptyPasswords no
+
+# Change to yes to enable challenge-response passwords (beware issues with
+
+# some PAM modules and threads)
+
+### KbdInteractiveAuthentication yes
