@@ -1,3 +1,10 @@
+### To enable ssh connection
+
+cd /etc/ssh
+
+vim sshd_config
+
+
 #Authentication:
 
 #LoginGraceTime 2m
