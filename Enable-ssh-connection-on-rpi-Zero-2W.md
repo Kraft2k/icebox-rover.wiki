@@ -1,4 +1,5 @@
-### To enable ssh connection
+### To enable ssh connection edit file sshd_config
+
 
 cd /etc/ssh
 
