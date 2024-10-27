@@ -30,6 +30,5 @@ KbdInteractiveAuthentication yes
 
 ______________________________________________________________________
 
-sudo systemctl restart ssh
 
 sudo systemctl restart sshd
