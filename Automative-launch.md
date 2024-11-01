@@ -50,7 +50,7 @@ Type=simple
 
 Environment="SHELL=/bin/bash"
 
-Environment="HOME=/home/ubuntu
+Environment="HOME=/home/ubuntu"
 
 ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/ubuntu/ros2_ws/install/setup.bash; ros2 run mobile_base_unit wandering'
 
@@ -83,7 +83,7 @@ Type=simple
 
 Environment="SHELL=/bin/bash"
 
-Environment="HOME=/home/orange-pi
+Environment="HOME=/home/orange-pi"
 
 ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/orange-pi/ros2_ws/install/setup.bash; ros2 launch barra_description joystick.launch.py'
 
