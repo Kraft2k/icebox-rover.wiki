@@ -99,10 +99,42 @@ WantedBy=multi-user.target
 
 ____________________________________________
 
+### Paste this text in file mobile_base.service
+
+____________________________________________
 
 
 
+[Unit]
 
+Description=ROS 2 Run mobile_base
+
+After=network.target
+
+[Service]
+
+Type=simple
+
+Environment="SHELL=/bin/bash"
+
+Environment="HOME=/home/kraft"
+
+Environment="PYTHONPATH=/home/kraft/PyVESC/src:$PYTHONPATH"
+
+ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash && source /home/kraft/ros2_ws/install/setup.bash && exec ros2 run mobile_base_unit mobile_base >> /home/kraft/mobile_base.log 2>&1'
+
+Restart=on-failure
+
+User=kraft
+
+WorkingDirectory=/home/kraft
+
+[Install]
+
+WantedBy=multi-user.target
+
+
+____________________________________________
 
 
 
