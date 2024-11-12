@@ -136,6 +136,30 @@ WantedBy=multi-user.target
 
 ____________________________________________
 
+### Paste this text in file pigpiod.service
+____________________________________________
+
+[Unit]
+
+Description=Pigpio daemon
+
+After=network.target
+
+[Service]
+
+Type=forking
+
+ExecStart=/usr/local/bin/pigpiod
+
+User=root
+
+Restart=on-failure
+
+[Install]
+
+WantedBy=multi-user.target
+
+
 
 
 
