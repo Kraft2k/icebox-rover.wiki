@@ -18,6 +18,11 @@ pip install .
 
 find . -name 'pyvesc*'
 
+export PYTHONPATH=/home/kraft/.local/lib/python3.10/site-packages:$PYTHONPATH
+
+export PYTHONPATH=/home/kraft/PyVESC/src:$PYTHONPATH
+
+
 ### for Paspberry PI
 
 sudo apt -y install python3-rpi.gpio
