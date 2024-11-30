@@ -4,7 +4,9 @@ sudo apt install python3-pip
 Install ROS2 FOXY
 https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
-sudo apt install ros-foxy-tf-transformations
+sudo apt install ros-humble-tf-transformations
+
+sudo apt install ros-humble-example-interfaces
 
 pip3 install transforms3d
 
@@ -17,6 +19,8 @@ cd PyVESC/
 pip install .
 
 find . -name 'pyvesc*'
+
+### Put in .bashrc
 
 export PYTHONPATH=/home/kraft/.local/lib/python3.10/site-packages:$PYTHONPATH
 
