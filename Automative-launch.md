@@ -181,49 +181,28 @@ sudo systemctl enable realsense.service
 cd /etc/systemd/system
 
 vim vpn_on.service
-
-[Unit]
-
-Description=On VPN service
-
-After=network.target
-
-[Service]
-
-ExecStart=/usr/bin/bash -c 'wg-quick up /etc/wireguard/wg0.conf'
-
-ExecStop=/usr/bin/bash -c 'wg-quick down /etc/wireguard/wg0.conf'
-
-Restart=on-failure
-
-RestartSec=5
-
-[Install]
-
-WantedBy=multi-user.target
-
-### on robot Boris
-
-[Unit]
-
-Description=On VPN service
-
-After=network.target
-
-[Service]
-
-ExecStart=/usr/bin/bash -c 'wg-quick up /etc/wireguard/wg0.conf'
-
-Restart=on-failure
-
-RestartSec=5
-
-[Install]
-
-WantedBy=multi-user.target
-
  
+[Unit]
 
+Description=On VPN service
+
+After=network-online.target
+
+Wants=network-online.target
+
+[Service]
+
+Type=oneshot
+
+ExecStart=/usr/bin/bash -c "wg-quick up /etc/wireguard/wg0.conf"
+
+ExecStop=/usr/bin/bash -c "wg-quick down /etc/wireguard/wg0.conf"
+
+RemainAfterExit=yes
+
+[Install]
+
+WantedBy=multi-user.target
 
 ### Change 
 
