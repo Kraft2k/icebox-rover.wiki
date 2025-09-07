@@ -133,6 +133,45 @@ WorkingDirectory=/home/kraft
 
 WantedBy=multi-user.target
 
+____________________________________________
+
+### Paste this text in file flysky_control.service
+
+____________________________________________
+
+[Unit]
+
+Description=ROS 2 Run flysky control
+
+After=network.target
+
+[Service]
+
+Type=simple
+
+User=zero2w
+
+WorkingDirectory=/home/zero2w
+
+# Добавьте эти переменные окружения
+
+Environment="ROS_DOMAIN_ID=0"
+
+Environment="SHELL=/bin/bash"
+
+Environment="HOME=/home/zero2w"
+
+# Команда запуска остается той же
+
+ExecStart=/usr/bin/bash -c 'source /opt/ros/humble/setup.bash; source /home/zero2w/ros2_ws/install/setup.bash; ros2 run manual_control flysky_control'
+
+Restart=on-failure
+
+[Install]
+
+WantedBy=multi-user.target
+
+
 
 ____________________________________________
 
