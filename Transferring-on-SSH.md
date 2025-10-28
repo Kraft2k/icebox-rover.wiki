@@ -10,7 +10,9 @@ scp orangepi@192.168.0.155:/home/orangepi/main.py /home/ubuntu
 
 scp -r /home/ubuntu/folder orangepi@:192.168.0.155/home/orangepi
 
-scp -r pi@192.168.0.131:/home/pi/ros2_ws/src/zuuu_hal/zuuu_hal /home/kraft
+### Transfering folder from remote to a local
+
+scp -r orangepi@10.0.0.12:/home/orangepi/agro_rover /home/kraft
 
 
 unzip archive.zip -d /home/user/extracted
