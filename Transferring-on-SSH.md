@@ -8,7 +8,7 @@ scp orangepi@192.168.0.155:/home/orangepi/main.py /home/ubuntu
 
 ### Tranferring folder
 
-scp -r /home/ubuntu/folder orangepi@:192.168.0.155/home/orangepi
+scp -r /home/ubuntu/folder orangepi@192.168.0.155:/home/orangepi
 
 ### Transfering folder from remote to a local
 
